@@ -13,6 +13,7 @@ from pipeline.music import run_music_stage
 from pipeline.narration import run_narration_stage
 from pipeline.shots import run_shots_stage
 
+
 FINAL_DIR = OUTPUTS_DIR / "final"
 WORK_DIR = OUTPUTS_DIR / "_work"
 
