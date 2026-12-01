@@ -1,6 +1,6 @@
 # Heritage Short Pipeline
 
-An automated, multi-stage Python and FFmpeg pipeline that turns a schema-validated storyboard (`storyboard.json`) into keyframes, motion clips, narration audio, background score, subtitles, an AI disclosure end card, and both **16:9** and **9:16** MP4 exports[cite: 2, 26].
+An automated, multi-stage Python and FFmpeg pipeline that turns a schema-validated storyboard (`storyboard.json`) into keyframes, motion clips, narration audio, background score, subtitles, an AI disclosure end card, and both **16:9** and **9:16** MP4 exports.
 
 ## Quick Start
 
