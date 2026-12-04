@@ -16,3 +16,4 @@
 
 - **What happened:** Pasting shell commands into `pipeline/common.py` initially caused syntax issues, and Windows PowerShell does not always include GNU `make` by default.
 - **What we tried:** Separated Python stage modules under `pipeline/`, verified with `python -m pipeline.run_pipeline`, and kept `Makefile` for environments with `make` installed[cite: 5, 9, 10].
+
